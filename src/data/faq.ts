@@ -30,9 +30,9 @@ export const homepageFaqs: Faq[] = [
       "You and your friends each say yes to trailers you like. When two or more of you say yes to the same film or series, ReelMatch records it as a match and surfaces it to everyone involved. Instead of debating a shortlist, you open the app and pick from titles everyone has already said yes to.",
   },
   {
-    question: "Is ReelMatch like Tinder for movies?",
+    question: "Do you swipe on movies in ReelMatch?",
     answer:
-      "Yes, in the swiping sense. ReelMatch is a movie matching app: you each swipe right on trailers you want to watch and left on ones you don't, and when you both swipe right on the same title it's a match. Nothing is shared beyond your matches, and it works for couples, friends and families on iPhone and Android.",
+      "Yes. ReelMatch is a movie matcher: you each swipe on trailers to say yes or no, and when you both say yes to the same title it's a match. Nothing is shared beyond your matches, and it works for couples, friends and families on iPhone and Android.",
   },
   {
     question: "Is my watch history private?",
