@@ -47,6 +47,17 @@ export function withStoreAttribution(url: string, page: string): string {
   return `${url}&referrer=${encodeURIComponent(referrer)}`;
 }
 
+/** The visitor's own store on a phone or tablet; undefined elsewhere. */
+export function phoneStoreUrl(page: string): string | undefined {
+  const ua = navigator.userAgent;
+  if (isCrawler(ua)) return undefined;
+  if (/iphone|ipad|ipod/i.test(ua))
+    return withStoreAttribution("https://apps.apple.com/app/reelmatch/id6457263386", page);
+  if (/android/i.test(ua))
+    return withStoreAttribution("https://play.google.com/store/apps/details?id=team.dsa.reelmatch", page);
+  return undefined;
+}
+
 type Gtag = (command: "event", name: string, params: Record<string, string>) => void;
 
 /** No-op until a GA4 web stream is installed on the site. */

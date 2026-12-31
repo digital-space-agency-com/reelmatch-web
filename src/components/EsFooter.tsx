@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { INSTAGRAM_URL, YOUTUBE_URL } from "@/seo/site";
 import { guidesEs } from "@/data/guidesEs";
 import { collections, collectionPath } from "@/data/collections";
+import MoreApps from "./MoreApps";
 
 /** Footer for the Spanish pages (/es and /es/download). */
 const EsFooter: React.FC = () => (
@@ -59,6 +60,9 @@ const EsFooter: React.FC = () => (
           ))}
       </ul>
     </nav>
+    <div className="container mx-auto px-4">
+      <MoreApps spanish />
+    </div>
     <p className="container mx-auto px-4 mt-6 text-sm text-gray-500">
       Datos de películas de TMDB. Tráilers de YouTube. © Digital Space
       Agency UG

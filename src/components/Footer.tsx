@@ -1,5 +1,6 @@
 import React from "react";
 import Logo from "./ui/Logo";
+import MoreApps from "./MoreApps";
 import { INSTAGRAM_URL, YOUTUBE_URL } from "@/seo/site";
 import { useWebCheckoutEnabled } from "@/lib/remoteConfig";
 import { Link, useLocation, useNavigate } from "react-router-dom";
@@ -454,6 +455,8 @@ const Footer: React.FC = () => {
             </ul>
           </div>
         </div>
+
+        <MoreApps />
 
         {/* Copyright and Attribution Section */}
         <div className="mt-12 pt-8 border-t border-gray-800 text-center">

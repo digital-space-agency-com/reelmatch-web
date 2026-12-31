@@ -19,12 +19,16 @@ import {
   type Movie,
   type Mood,
 } from "@/data/movies";
+import { phoneStoreUrl } from "@/lib/download";
 
 type Gtag = (
   command: "event",
   name: string,
   params: Record<string, string>,
 ) => void;
+
+const saveClass =
+  "flex items-center gap-2 rounded-full border-2 border-reelmatch-primary bg-reelmatch-primary px-4 py-2 text-sm font-semibold text-reelmatch-dark transition-opacity hover:opacity-90 sm:text-base";
 
 const trailerUrl = (movie: Movie) =>
   `https://www.youtube.com/results?search_query=${encodeURIComponent(`${movie.title} ${movie.year} trailer`)}`;
@@ -58,6 +62,9 @@ const MovieGenerator: React.FC<{ path: string }> = ({ path }) => {
   const [mood, setMood] = useState<Mood | undefined>(page.mood);
   const [audience, setAudience] = useState<Audience | undefined>();
   const [pick, setPick] = useState<Movie | null>(null);
+  // Set after mount so server and client render the same markup.
+  const [storeUrl, setStoreUrl] = useState<string>();
+  useEffect(() => setStoreUrl(phoneStoreUrl(path)), [path]);
   const resultRef = useRef<HTMLElement>(null);
   // Starts with the hand-picked guide movies; the larger TMDB pool loads
   // after the page is up, so it never slows the first paint or other pages.
@@ -224,14 +231,25 @@ const MovieGenerator: React.FC<{ path: string }> = ({ path }) => {
           </section>
 
           <div className="flex flex-wrap items-center gap-x-3 gap-y-3 lg:col-start-2">
-            <Link
-              to="/download"
-              onClick={() => track("generator_app_click", shown)}
-              className="flex items-center gap-2 rounded-full border-2 border-reelmatch-primary bg-reelmatch-primary px-4 py-2 text-sm font-semibold text-reelmatch-dark transition-opacity hover:opacity-90 sm:text-base"
-            >
-              <ThumbsUp className="h-5 w-5" aria-hidden="true" />
-              Save it in ReelMatch
-            </Link>
+            {storeUrl ? (
+              <a
+                href={storeUrl}
+                onClick={() => track("generator_app_click", shown)}
+                className={saveClass}
+              >
+                <ThumbsUp className="h-5 w-5" aria-hidden="true" />
+                Save it in ReelMatch
+              </a>
+            ) : (
+              <Link
+                to="/download"
+                onClick={() => track("generator_app_click", shown)}
+                className={saveClass}
+              >
+                <ThumbsUp className="h-5 w-5" aria-hidden="true" />
+                Save it in ReelMatch
+              </Link>
+            )}
             <p className="flex w-full gap-x-5 whitespace-nowrap text-sm sm:ml-auto sm:w-auto">
               <a
                 href={trailerUrl(shown)}
