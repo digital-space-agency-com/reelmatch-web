@@ -131,7 +131,7 @@ export const listGuidesEn: Guide[] = [
           "Yes. ReelMatch is a free movie picker for couples, friends and families on iPhone and Android. You each swipe through trailers on your own phone, and it shows only the titles you both said yes to.",
       },
     ],
-    related: [
+    related: ["valentines-day-movies", 
       "feel-good-movies",
       "how-to-decide-what-to-watch-with-your-partner",
       "movies-to-watch-with-friends",
@@ -1070,5 +1070,110 @@ export const listGuidesEn: Guide[] = [
       },
     ],
     related: ["family-christmas-movies", "family-movies-to-watch", "movies-to-watch-with-your-mom"],
+  },
+
+  {
+    slug: "valentines-day-movies",
+    title: "Valentine's Day movies: 29 to watch together",
+    metaTitle: "Valentine's Day Movies to Watch Together: 29 Picks",
+    description:
+      "29 Valentine's Day movies for a night in: romantic classics, romantic comedies, tearjerkers and picks for people who don't like anything mushy.",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    answer:
+      "Good Valentine's Day movies include When Harry Met Sally, Before Sunrise, Notting Hill, The Princess Bride and About Time. If one of you wants romance and the other doesn't, start with a comedy, and let you both say yes to the trailer before pressing play.",
+    intro: [
+      "A movie at home is the easiest Valentine's Day plan, until you spend the first 40 minutes deciding what to put on. Pick before the food arrives.",
+      "These are grouped by mood, so you can agree on the kind of night first and the title second.",
+    ],
+    sections: [
+      {
+        heading: "Romantic classics",
+        list: [
+          "Casablanca (1942, PG): a wartime love story that still earns its famous lines.",
+          "Roman Holiday (1953): Audrey Hepburn and Gregory Peck loose in Rome for a day.",
+          "When Harry Met Sally... (1989, R): can friends fall in love? Still the best argument about it.",
+          "Pretty Woman (1990, R): a glossy fairytale carried by its two leads.",
+          "Sleepless in Seattle (1993, PG): gentle, funny and built around a radio call.",
+          "Before Sunrise (1995, R): two strangers, one night in Vienna and a lot of talking.",
+          "Titanic (1997, PG-13): the big one, if you have three hours and tissues.",
+          "Notting Hill (1999, PG-13): a bookshop owner and a movie star, with great friends around them.",
+        ],
+      },
+      {
+        heading: "Romantic comedies",
+        list: [
+          "10 Things I Hate About You (1999, PG-13): a high-school take on Shakespeare with real charm.",
+          "50 First Dates (2004, PG-13): sweeter than you expect from an Adam Sandler comedy.",
+          "The Proposal (2009, PG-13): a fake engagement that goes to Alaska.",
+          "Crazy, Stupid, Love (2011, PG-13): several love stories that collide very neatly.",
+          "Crazy Rich Asians (2018, PG-13): a lavish trip to Singapore to meet the family.",
+          "Set It Up (2018, TV-14): two assistants try to get their bosses together.",
+          "Palm Springs (2020, R): a wedding stuck in a time loop, and very funny.",
+        ],
+      },
+      {
+        heading: "Emotional romance",
+        list: [
+          "Eternal Sunshine of the Spotless Mind (2004, R): a couple tries to forget each other.",
+          "The Notebook (2004, PG-13): the classic tearjerker.",
+          "About Time (2013, R): time travel used mostly to enjoy ordinary days.",
+          "La La Land (2016, PG-13): music, ambition and a bittersweet ending.",
+          "Past Lives (2023, PG-13): a quiet, grown-up story about the one who moved away.",
+        ],
+      },
+      {
+        heading: "Not too mushy",
+        list: [
+          "The Princess Bride (1987, PG): romance, sword fights and jokes for everyone.",
+          "Shaun of the Dead (2004, R): billed as a romantic comedy with zombies.",
+          "Mr. & Mrs. Smith (2005, PG-13): an action movie about a marriage in trouble.",
+          "Game Night (2018, R): a married couple's competitive streak gets out of hand.",
+        ],
+      },
+      {
+        heading: "For friends or a night in alone",
+        list: [
+          "Clueless (1995, PG-13): matchmaking in Beverly Hills.",
+          "Legally Blonde (2001, PG-13): a breakup that turns into something much better.",
+          "Enchanted (2007, PG): a cartoon princess lands in New York.",
+          "Up (2009, PG): the first ten minutes are a whole love story.",
+          "Bridesmaids (2011, R): friendship, weddings and chaos.",
+        ],
+      },
+      {
+        heading: "How to pick one in five minutes",
+        ordered: true,
+        list: [
+          "Agree on the mood: funny, emotional or not mushy at all.",
+          "Each of you names two titles from that group.",
+          "Watch the four trailers and take the one you both like. If it's a tie, the person who cooked decides.",
+        ],
+      },
+      {
+        heading: "Choosing together with ReelMatch",
+        paragraphs: [
+          "In ReelMatch each of you swipes through trailers on your own phone, and the app shows the titles you both said yes to. Do it on the way home and date night starts with the movie already chosen. It's free on iPhone and Android.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is a good movie to watch on Valentine's Day?",
+        answer:
+          "When Harry Met Sally (1989) is a safe choice because it is funny as well as romantic. Before Sunrise (1995) suits a quieter night and The Princess Bride (1987) works for almost anyone.",
+      },
+      {
+        question: "What if my partner doesn't like romantic movies?",
+        answer:
+          "Try a movie where the romance shares the screen with something else, such as The Princess Bride (1987), Shaun of the Dead (2004) or Game Night (2018).",
+      },
+      {
+        question: "What can I watch on Valentine's Day with friends?",
+        answer:
+          "Clueless (1995), Legally Blonde (2001) and Bridesmaids (2011) are easy group picks.",
+      },
+    ],
+    related: ["movies-to-watch-as-a-couple", "how-to-decide-what-to-watch-with-your-partner", "movies-to-watch-with-friends"],
   },
 ];

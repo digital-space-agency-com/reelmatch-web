@@ -83,6 +83,7 @@ const GUIDE_AUDIENCE: Record<string, Audience[]> = {
   "movies-to-watch-with-your-mom": ["parents"],
   "family-christmas-movies": ["family"],
   "thanksgiving-movies": ["family", "parents"],
+  "valentines-day-movies": ["couple"],
 };
 
 const GUIDE_SEASON: Record<string, Season> = {
