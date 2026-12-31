@@ -38,7 +38,7 @@ const screenshots = [
   { src: "/images/press/reelmatch-home-screen.jpg", alt: "ReelMatch home screen with a TV show trailer playing on the swipe card", caption: "Home screen" },
   { src: "/images/press/reelmatch-liked.jpg", alt: "ReelMatch liked list showing saved movies and documentaries in a grid", caption: "Your liked list" },
   { src: "/images/press/reelmatch-quickmatch.jpg", alt: "ReelMatch QuickMatch screen for swiping with one friend in real time", caption: "QuickMatch with a friend" },
-  { src: "/images/press/reelmatch-friends.jpg", alt: "ReelMatch friends screen showing the titles each friend also said yes to, with names blurred", caption: "Matches with friends" },
+  { src: "/images/press/reelmatch-friends.jpg", alt: "ReelMatch friends screen showing the titles each friend also said yes to, with names blurred", caption: "Titles friends also said yes to" },
   { src: "/images/press/reelmatch-streaming-filters.jpg", alt: "ReelMatch settings with streaming service filters", caption: "Streaming service filters" },
 ];
 

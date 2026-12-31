@@ -230,10 +230,10 @@ const GuideDetail = ({ lang = "en" }: { lang?: "en" | "es" }) => {
                   to="/#faq"
                   className="font-medium underline underline-offset-4 hover:text-reelmatch-primary transition-colors"
                 >
-                  Is ReelMatch like Tinder for movies?
+                  Do you swipe on movies in ReelMatch?
                 </Link>
                 <p className="text-sm text-reelmatch-gray">
-                  How the free ReelMatch movie matcher works: swipe trailers, match on what you both want to watch.
+                  How the free ReelMatch movie matcher works: swipe trailers and see what you both want to watch.
                 </p>
               </li>
             )}

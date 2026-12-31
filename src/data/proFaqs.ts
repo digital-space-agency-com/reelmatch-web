@@ -27,7 +27,7 @@ export const proFaqs: Faq[] = [
       "Yes. Payments are processed by Stripe. ReelMatch never sees or stores your card details.",
   },
   {
-    question: "Do I need ReelMatch Pro to match with friends?",
+    question: "Do I need ReelMatch Pro to swipe with friends?",
     answer:
       "No. Matching is free for everyone, with 15 swipes a day on the free plan and bonus swipes when you invite friends. Pro is for people who want to swipe without limits and filter by service or genre.",
   },

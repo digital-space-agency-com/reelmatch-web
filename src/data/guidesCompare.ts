@@ -47,7 +47,7 @@ export const guidesCompare: Guide[] = [
           columns: ["", "ReelMatch", "Matched"],
           rows: [
             ["Built for", "Couples, friends, families and groups", "Couples (two people)"],
-            ["How you choose", "Swipe on trailers; titles you all said yes to become matches", "Swipe on titles; both swipe right and it is a match"],
+            ["How you choose", "Swipe on trailers; titles you all said yes to become matches", "Swipe on titles; both swipe yes and it is a match"],
             ["Taste learning", "Recommendations from your swipes and likes", "Rate what you have seen; learns over time and suggests titles other couples liked"],
             ["Trailers", "Yes, you swipe on trailers", "Not stated"],
             ["Streaming service filter", "Yes, in Pro; shows where each title is streaming", "Yes; shows where matches are streaming"],
@@ -94,7 +94,7 @@ export const guidesCompare: Guide[] = [
           "Matched describes itself as an app for couples, so it is built for two. ReelMatch supports matching across a group of connected friends or family.",
       },
     ],
-    related: ["matched-app-alternatives", "best-movie-matching-apps", "movie-matcher-for-couples-with-different-tastes", "tinder-for-movies"],
+    related: ["matched-app-alternatives", "best-movie-matching-apps", "movie-matcher-for-couples-with-different-tastes", "swipe-to-pick-a-movie"],
   },
 
   {
@@ -221,26 +221,26 @@ export const guidesCompare: Guide[] = [
   },
 
   {
-    slug: "tinder-for-movies",
-    title: "Tinder for movies: apps where you swipe to pick what to watch",
-    metaTitle: "Tinder for Movies: Swipe Apps to Pick What to Watch",
+    slug: "swipe-to-pick-a-movie",
+    title: "Swipe to pick a movie: apps that show what you all said yes to",
+    metaTitle: "Swipe to Pick a Movie: Apps for Choosing Together",
     description:
-      "What 'Tinder for movies' means, how swipe-to-match works, and the best apps for it on iPhone and Android, including ReelMatch, Matched, Filmatch and Taste.",
+      "How swipe-to-pick movie apps work and which to try on iPhone and Android, including ReelMatch, Matched, Filmatch and Taste.",
     published: "2026-10-30",
-    updated: "2026-10-30",
+    updated: "2026-12-31",
     answer:
-      "'Tinder for movies' is an app where you and someone else each swipe right or left on films on your own phones, and when you both swipe right on the same title it is a match. ReelMatch, Matched, Filmatch and Swyf all work this way.",
+      "A swipe-to-pick movie app lets each person say yes or no to films on their own phone, then shows the titles you all said yes to. ReelMatch, Matched, Filmatch and Swyf all work this way.",
     intro: [
-      "The phrase is shorthand for a simple idea: swipe like a dating app, but on movies, and the app shows only what everyone agreed on. It ends the 'what do you want to watch?' loop.",
+      "The idea is simple: everyone swipes separately, and the app shows only what you agree on. It ends the 'what do you want to watch?' loop.",
     ],
     sections: [
       {
         heading: "How it works",
         ordered: true,
         list: [
-          "Each person opens the app on their own phone and swipes right (yes) or left (no) on movies and shows.",
+          "Each person opens the app on their own phone and swipes yes or no on movies and shows.",
           "You connect, with a code, an invite or a shared session.",
-          "When two or more of you swipe right on the same title, it is a match.",
+          "When two or more of you say yes to the same title, it is a match.",
           "You pick from the matches, often with a filter for the streaming services you have.",
         ],
       },
@@ -265,12 +265,12 @@ export const guidesCompare: Guide[] = [
     ],
     faqs: [
       {
-        question: "Is there a Tinder for movies app?",
+        question: "Is there an app where you swipe to choose a movie?",
         answer:
           "Yes. ReelMatch, Matched, Filmatch, Swyf, MatchWatch and Match a Movie all let you swipe on movies and see only the titles you both said yes to. ReelMatch is free on iPhone and Android.",
       },
       {
-        question: "Is ReelMatch like Tinder for movies?",
+        question: "Do you swipe on movies in ReelMatch?",
         answer:
           "Yes. You swipe on movie and show trailers, your friend or partner does the same, and any title you both say yes to becomes a match.",
       },
@@ -374,7 +374,7 @@ export const guidesCompare: Guide[] = [
         heading: "Use them together",
         ordered: true,
         list: [
-          "Match with ReelMatch to agree on a film.",
+          "Swipe in ReelMatch to agree on a film.",
           "If you want a second opinion on availability or price, check the title in JustWatch or Reelgood.",
           "Save the runners-up for another night.",
         ],
@@ -392,7 +392,7 @@ export const guidesCompare: Guide[] = [
           "JustWatch is a streaming guide with watchlists and filters. For two or more people swiping and matching, use a movie matcher such as ReelMatch.",
       },
     ],
-    related: ["movie-matcher-for-netflix-prime-video-disney-plus", "best-movie-matching-apps", "tinder-for-movies"],
+    related: ["movie-matcher-for-netflix-prime-video-disney-plus", "best-movie-matching-apps", "swipe-to-pick-a-movie"],
   },
 
   {
@@ -543,7 +543,7 @@ export const guidesCompare: Guide[] = [
           "Collect everyone's yes list first, pick from the overlap, and use a veto or alternating choice if there's no overlap.",
       },
     ],
-    related: ["how-to-pick-a-movie-for-a-group", "tinder-for-movies", "best-movie-matching-apps"],
+    related: ["how-to-pick-a-movie-for-a-group", "swipe-to-pick-a-movie", "best-movie-matching-apps"],
   },
 
   {
@@ -589,7 +589,7 @@ export const guidesCompare: Guide[] = [
           "Yes, with ReelMatch, Matched, Filmatch or MatchWatch, because each has apps for both.",
       },
     ],
-    related: ["best-movie-matching-apps", "matched-app-alternatives", "tinder-for-movies"],
+    related: ["best-movie-matching-apps", "matched-app-alternatives", "swipe-to-pick-a-movie"],
   },
 
   {

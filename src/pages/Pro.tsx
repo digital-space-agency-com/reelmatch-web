@@ -41,7 +41,7 @@ const benefits = [
 ];
 
 const comparison: [string, boolean, boolean][] = [
-  ["Swipe trailers and match with friends and family", true, true],
+  ["Swipe trailers and agree on films with friends and family", true, true],
   ["Group matching for three or more", true, true],
   ["iPhone and Android together", true, true],
   ["Unlimited daily swipes", false, true],

@@ -207,6 +207,24 @@ for (const page of pages) {
   );
 }
 
+/* ------------------------------------------------------------ moved pages */
+
+const moved = { "/guides/tinder-for-movies": "/guides/swipe-to-pick-a-movie" };
+for (const [from, to] of Object.entries(moved)) {
+  const target = canonicalFor(to);
+  const html = `<!doctype html>
+<meta charset="utf-8">
+<title>Page moved</title>
+<link rel="canonical" href="${target}">
+<meta http-equiv="refresh" content="0; url=${target}">
+<a href="${target}">This page has moved</a>
+`;
+  for (const file of outputPaths(from)) {
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, html);
+  }
+}
+
 /* ---------------------------------------------------------------- sitemap */
 
 const sitemapEntries = pages
