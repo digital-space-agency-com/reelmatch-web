@@ -12,7 +12,7 @@ const MORE_APPS = [
   { name: "Hushlevel", url: "https://hushlevel.com/", pkg: "team.dsa.hushlevel",
     en: "auto volume leveler for quieter ads and clearer speech on Google TV",
     es: "nivelador de volumen para anuncios más suaves y voces más claras en Google TV" },
-  { name: "Screenslate", url: "https://screenslate.web.app/", pkg: "team.dsa.screenslate",
+  { name: "Screenslate", url: "https://screenslate-app.web.app/", pkg: "team.dsa.screenslate",
     en: "screen translator for Android that works on your phone",
     es: "traductor de pantalla para Android que funciona en tu teléfono" },
   { name: "Hushdo", url: "https://hushdo.com/", pkg: "team.dsa.hushdo",
