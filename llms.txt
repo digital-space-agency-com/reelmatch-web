@@ -48,7 +48,7 @@ ReelMatch does not stream anything. It tells you what to watch and where it is a
 - [ReelMatch vs Matched: which movie matching app is better?](https://reelmatch.app/guides/reelmatch-vs-matched): ReelMatch and Matched compared honestly: group size, trailers, streaming filters, platforms and price. Which movie matching app fits couples, friends or families.
 - [Matched app alternatives: 6 movie matching apps for couples and groups](https://reelmatch.app/guides/matched-app-alternatives): Looking for a Matched alternative? Six movie matching apps compared: ReelMatch, Filmatch, MatchWatch, Swyf, Match a Movie and Movie Matchup, with what each is best at.
 - [ReelMatch vs Filmatch: movie matching apps compared](https://reelmatch.app/guides/reelmatch-vs-filmatch): ReelMatch vs Filmatch side by side: platforms, group mode, trailers, streaming filters and price, so you can pick the right movie matching app.
-- [Tinder for movies: apps where you swipe to pick what to watch](https://reelmatch.app/guides/tinder-for-movies): What 'Tinder for movies' means, how swipe-to-match works, and the best apps for it on iPhone and Android, including ReelMatch, Matched, Filmatch and Taste.
+- [Swipe to pick a movie: apps that show what you all said yes to](https://reelmatch.app/guides/swipe-to-pick-a-movie): How swipe-to-pick movie apps work and which to try on iPhone and Android, including ReelMatch, Matched, Filmatch and Taste.
 - [A movie matcher for Netflix, Prime Video, Disney+ and every other streaming service](https://reelmatch.app/guides/movie-matcher-for-netflix-prime-video-disney-plus): How to pick a movie across Netflix, Prime Video, Disney+ and every other streaming service in one app, with a shared swipe-to-match deck you filter by the services you have.
 - [ReelMatch vs JustWatch and Reelgood: matcher or streaming guide?](https://reelmatch.app/guides/reelmatch-vs-justwatch): ReelMatch is a movie matcher; JustWatch and Reelgood are streaming guides. What each does, and how to use them together to decide what to watch and where.
 - [The best movie matcher for couples with different tastes](https://reelmatch.app/guides/movie-matcher-for-couples-with-different-tastes): How couples with very different taste in movies can pick something both enjoy, and which movie matching apps do it best, from trailers to taste learning.
@@ -91,9 +91,9 @@ Yes, that's what it's built for. You each swipe through trailers privately, and 
 
 You and your friends each say yes to trailers you like. When two or more of you say yes to the same film or series, ReelMatch records it as a match and surfaces it to everyone involved. Instead of debating a shortlist, you open the app and pick from titles everyone has already said yes to.
 
-### Is ReelMatch like Tinder for movies?
+### Do you swipe on movies in ReelMatch?
 
-Yes, in the swiping sense. ReelMatch is a movie matching app: you each swipe right on trailers you want to watch and left on ones you don't, and when you both swipe right on the same title it's a match. Nothing is shared beyond your matches, and it works for couples, friends and families on iPhone and Android.
+Yes. ReelMatch is a movie matcher: you each swipe on trailers to say yes or no, and when you both say yes to the same title it's a match. Nothing is shared beyond your matches, and it works for couples, friends and families on iPhone and Android.
 
 ### Is my watch history private?
 

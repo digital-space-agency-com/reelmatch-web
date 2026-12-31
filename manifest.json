@@ -1,7 +1,7 @@
 {
   "name": "ReelMatch - Find Movies You Both Love",
   "short_name": "ReelMatch",
-  "description": "Find movies you both love! Swipe trailers, create watchlists, and match with friends on films and series you'll both enjoy.",
+  "description": "Find movies you both love! Swipe trailers, create watchlists, and agree with friends on films and series you'll all enjoy.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
