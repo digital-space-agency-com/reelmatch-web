@@ -14,7 +14,7 @@ export const listGuidesEn: Guide[] = [
   {
     slug: "movies-to-watch-as-a-couple",
     title: "Movies to watch with your boyfriend or girlfriend (and how to pick one you'll both enjoy)",
-    metaTitle: "Movies to Watch With Your Boyfriend or Girlfriend: 20 Picks",
+    metaTitle: "20 Movies to Watch With Your Boyfriend or Girlfriend Tonight",
     description:
       "20 movies to watch with your boyfriend or girlfriend, grouped by the kind of night you want, plus a five-minute way for couples to pick one without arguing.",
     published: "2026-09-25",
@@ -271,7 +271,7 @@ export const listGuidesEn: Guide[] = [
   {
     slug: "movies-to-watch-with-friends",
     title: "Movies to watch with friends: movie night ideas by genre",
-    metaTitle: "Movies to Watch With Friends: Movie Night Ideas by Genre",
+    metaTitle: "15 Movies to Watch With Friends: Funny, Scary and Mystery",
     description:
       "How to pick movies to watch with friends without an endless debate, plus 15 movie night ideas by genre, from comedies and horror to mysteries.",
     published: "2026-09-25",
@@ -624,7 +624,7 @@ export const listGuidesEn: Guide[] = [
   {
     slug: "movies-to-watch-with-your-mom",
     title: "Good movies to watch with your mom: cute, funny and feel-good picks",
-    metaTitle: "Best Movies to Watch With Your Mom: 20 Picks She'll Love",
+    metaTitle: "20 Best Movies to Watch With Your Mom: Funny and Feel-Good",
     description:
       "The 20 best movies to watch with your mom: feel-good comedies, mother-daughter favorites and moving dramas, plus picks for mom and dad together.",
     published: "2026-09-29",

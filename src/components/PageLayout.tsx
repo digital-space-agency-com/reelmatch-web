@@ -2,6 +2,7 @@ import React from "react";
 import Header from "./Header";
 import Footer from "./Footer";
 import EsFooter from "./EsFooter";
+import AndroidInstallBar from "./AndroidInstallBar";
 import { useDocumentMeta } from "@/seo/useDocumentMeta";
 
 type PageLayoutProps = {
@@ -19,6 +20,7 @@ const PageLayout: React.FC<PageLayoutProps> = ({ path, lang = "en", children }) 
       <Header lang={lang} />
       <main className="pt-28 pb-20">{children}</main>
       {lang === "es" ? <EsFooter /> : <Footer />}
+      <AndroidInstallBar path={path} lang={lang} />
     </div>
   );
 };

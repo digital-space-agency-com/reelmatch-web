@@ -332,6 +332,20 @@ const MovieGenerator: React.FC<{ path: string }> = ({ path }) => {
                 </Link>
               </li>
             ))}
+            {[
+              ["movies-to-watch-as-a-couple", "Movies to watch with your boyfriend or girlfriend"],
+              ["movies-to-watch-with-friends", "Movies to watch with friends"],
+              ["movies-to-watch-with-your-mom", "Movies to watch with your mom"],
+            ].map(([slug, text]) => (
+              <li key={slug}>
+                <Link
+                  to={`/guides/${slug}`}
+                  className="font-medium underline underline-offset-4 hover:text-reelmatch-primary"
+                >
+                  {text}
+                </Link>
+              </li>
+            ))}
             {collections
               .filter((c) => c.lang === "en")
               .map((c) => (
